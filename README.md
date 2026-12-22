@@ -62,10 +62,10 @@ cannot tell where a tool's judgements came from.
 | Document                          | What it covers                                               |                                                              |
 | --------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | **Framework v4.1**                | The method: the thirteen criteria, the scoring logic, the applicability rules, worked examples | [Read](https://scorecards.hiveit.ai/guide-framework.html) · [Markdown source](https://scorecards.hiveit.ai/ethics-framework.md) |
-| **AI scorecard methodology**      | Entity taxonomy, applicability matrix, constants, search standards for the AI domain | [Read](https://scorecards.hiveit.ai/guide-methodology-ai-ethics-scorecard.html) |
-| **Cloud and hosting methodology** | The same, for infrastructure providers, including the upstream-attribution rules | [Read](https://scorecards.hiveit.ai/guide-methodology-cloud-hosting-scorecard.html) |
-| **Tech-stack methodology**        | The same, for software and hosted services, including how a stack score is composed | [Read](https://scorecards.hiveit.ai/guide-methodology-tech-stack-scoring.html) |
-| **Impact calculator methodology** | The carbon and water model: constants, sources, band derivations, worked examples, and its restatement history | [Read](https://scorecards.hiveit.ai/guide-stack-impact-calculator-methodology.html) |
+| **AI scorecard methodology**      | Entity taxonomy, applicability matrix, constants, search standards for the AI domain | [Read](https://scorecards.hiveit.ai/guide-methodology-ai-ethics-scorecard.html) · [Markdown source](https://scorecards.hiveit.ai/methodology-ai-ethics-scorecard.md) |
+| **Cloud and hosting methodology** | The same, for infrastructure providers, including the upstream-attribution rules | [Read](https://scorecards.hiveit.ai/guide-methodology-cloud-hosting-scorecard.html) · [Markdown source](https://scorecards.hiveit.ai/methodology-cloud-hosting-scorecard.md) |
+| **Tech-stack methodology**        | The same, for software and hosted services, including how a stack score is composed | [Read](https://scorecards.hiveit.ai/guide-methodology-tech-stack-scoring.html) · [Markdown source](https://scorecards.hiveit.ai/methodology-tech-stack-scoring.md) |
+| **Impact calculator methodology** | The carbon and water model: constants, sources, band derivations, worked examples, and its restatement history | [Read](https://scorecards.hiveit.ai/guide-stack-impact-calculator-methodology.html) · [Markdown source](https://scorecards.hiveit.ai/stack-impact-calculator-methodology.md) |
 
 The methodology documents are written to be **peer reviewed**. They state their deviations from
 the framework, the decisions still open, and the places where a value is a judgement rather than
