@@ -6,7 +6,7 @@ ecosystems — and three scorecards built with it.**
 Published by [Hive IT](https://hiveit.co.uk), Sheffield. Live at
 **[scorecards.hiveit.ai](https://scorecards.hiveit.ai/)**.
 
-Framework **version 4.0**. Everything here is free to read, share and adapt with credit —
+Framework **version 4.1**. Everything here is free to read, share and adapt with credit —
 see [Licence](#licence).
 
 ---
@@ -61,7 +61,7 @@ cannot tell where a tool's judgements came from.
 
 | Document                          | What it covers                                               |                                                              |
 | --------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| **Framework v4.0**                | The method: the thirteen criteria, the scoring logic, the applicability rules, worked examples | [Read](https://scorecards.hiveit.ai/guide-framework.html) · [Markdown source](https://scorecards.hiveit.ai/ethics-framework.md) |
+| **Framework v4.1**                | The method: the thirteen criteria, the scoring logic, the applicability rules, worked examples | [Read](https://scorecards.hiveit.ai/guide-framework.html) · [Markdown source](https://scorecards.hiveit.ai/ethics-framework.md) |
 | **AI scorecard methodology**      | Entity taxonomy, applicability matrix, constants, search standards for the AI domain | [Read](https://scorecards.hiveit.ai/guide-methodology-ai-ethics-scorecard.html) |
 | **Cloud and hosting methodology** | The same, for infrastructure providers, including the upstream-attribution rules | [Read](https://scorecards.hiveit.ai/guide-methodology-cloud-hosting-scorecard.html) |
 | **Tech-stack methodology**        | The same, for software and hosted services, including how a stack score is composed | [Read](https://scorecards.hiveit.ai/guide-methodology-tech-stack-scoring.html) |
@@ -139,12 +139,12 @@ version history of the document it affects.
 
 ## Versions and provenance
 
-|                               |                                        |
-| ----------------------------- | -------------------------------------- |
-| Framework                     | **v4.0**, published 13 August 2026     |
-| Scorecard methodologies       | **v1.0**, approved 13 August 2026      |
-| Impact calculator methodology | **v1.6**, 13 August 2026               |
-| Evidence base                 | last reviewed and restated August 2026 |
+|                               |                                                              |
+| ----------------------------- | ------------------------------------------------------------ |
+| Framework                     | **v4.1**, published 16 December 2026 (v4.0: 13 August 2026)  |
+| Scorecard methodologies       | **v1.1**, approved 17 December 2026 (v1.0: 13 August 2026)   |
+| Impact calculator methodology | **v1.7**, 9 September 2026                                   |
+| Evidence base                 | full review July 2026, restated August 2026; source links and political-involvement evidence (criterion 11) re-checked December 2026 |
 
 All four scorecards declare the framework version they conform to, in the page and in their
 methodology document. The carbon arithmetic is cross-checked against the Green Web Foundation's
